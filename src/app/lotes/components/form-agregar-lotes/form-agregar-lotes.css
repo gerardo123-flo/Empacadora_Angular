@@ -1,0 +1,50 @@
+.form-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+mat-card {
+    border-radius: 0;
+}
+
+.mat-card-title {
+    margin: 15px 0;
+    font-size: 1.5rem;
+}
+
+.full-width {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.row-fields {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.half-width {
+    flex: 1;
+}
+
+.file-input-container {
+    padding: 20px;
+    border: 2px dashed #ccc;
+    background-color: #fafafa;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.file-label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.actions-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+}

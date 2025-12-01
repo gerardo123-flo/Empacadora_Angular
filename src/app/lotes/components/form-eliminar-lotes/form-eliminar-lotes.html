@@ -1,0 +1,17 @@
+<div class="form-container" style="padding: 20px;">
+    
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <mat-card>
+            <mat-card-header>
+                <mat-card-title>Eliminar Lote</mat-card-title>
+                <mat-card-subtitle>¿Estas Seguro?</mat-card-subtitle>
+            </mat-card-header>
+
+            <mat-card-actions align="start">
+                <button mat-flat-button color="warn" type="submit">Eliminar Definitivamente</button>
+                <a mat-stroked-button routerLink="/lotes" style="margin-left: 10px;">Cancelar</a>
+            </mat-card-actions>
+        </mat-card>
+    </form>
+
+</div>

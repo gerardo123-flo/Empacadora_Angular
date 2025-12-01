@@ -8,6 +8,10 @@ import { FormActualizarDestinos } from './destinos/components/form-actualizar-de
 import { FormEliminarDestinos } from './destinos/components/form-eliminar-destinos/form-eliminar-destinos';
 import { FormAgregarDestinos } from './destinos/components/form-agregar-destinos/form-agregar-destinos';
 import { ListDestinos } from './destinos/components/list-destinos/list-destinos';
+import { ListLotes } from './lotes/components/list-lotes/list-lotes';
+import { FormAgregarLotes } from './lotes/components/form-agregar-lotes/form-agregar-lotes';
+import { FormActualizarLotes } from './lotes/components/form-actualizar-lotes/form-actualizar-lotes';
+import { FormEliminarLotes } from './lotes/components/form-eliminar-lotes/form-eliminar-lotes';
 
 export const routes: Routes = [
     //proveedores
@@ -20,4 +24,9 @@ export const routes: Routes = [
     {path: 'destinos/agregar', component: FormAgregarDestinos},
     {path: 'destinos/editar/:id', component: FormActualizarDestinos},
     {path: 'destinos/eliminar/:id', component: FormEliminarDestinos},
+    //lotes
+    { path: 'lotes', component: ListLotes },        
+    { path: 'lotes/agregar', component: FormAgregarLotes }, 
+    { path: 'lotes/editar/:id', component: FormActualizarLotes },
+    { path: 'lotes/eliminar/:id', component: FormEliminarLotes },
 ];
