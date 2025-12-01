@@ -26,7 +26,7 @@ declare const L: any;
   templateUrl: './form-actualizar-proveedores.html',
   styleUrls: ['./form-actualizar-proveedores.css']
 })
-export class FormActualizarProveedores implements OnInit {
+export class FormActualizarProveedores {
   @Input('id') idInput!: string; 
   private router = inject(Router);
   private proveedorService = inject(ProveedorService);

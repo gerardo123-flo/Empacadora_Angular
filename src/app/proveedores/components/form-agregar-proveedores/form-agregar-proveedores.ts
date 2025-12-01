@@ -26,7 +26,7 @@ declare const L: any;
   templateUrl: './form-agregar-proveedores.html',
   styleUrls: ['./form-agregar-proveedores.css']
 })
-export class FormAgregarProveedores implements AfterViewInit {
+export class FormAgregarProveedores {
   private formBuilder = inject(FormBuilder);
   private router = inject(Router);
   private proveedorService = inject(ProveedorService);

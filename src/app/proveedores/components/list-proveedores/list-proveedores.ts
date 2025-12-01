@@ -24,7 +24,7 @@ declare const L: any;
   templateUrl: './list-proveedores.html',
   styleUrls: ['./list-proveedores.css']
 })
-export class ListProveedores implements OnInit {
+export class ListProveedores {
 
   private proveedorService = inject(ProveedorService);
   displayedColumns: string[] = ['nombre', 'direccion', 'telefono', 'acciones'];

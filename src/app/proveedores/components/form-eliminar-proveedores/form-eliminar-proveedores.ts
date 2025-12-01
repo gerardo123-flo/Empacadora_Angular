@@ -24,7 +24,7 @@ import { ProveedorService } from '../../services/proveedor';
   templateUrl: './form-eliminar-proveedores.html',
   styleUrls: ['./form-eliminar-proveedores.css']
 })
-export class FormEliminarProveedores implements OnInit {
+export class FormEliminarProveedores {
 
   private formbuilder = inject(FormBuilder);
   private router = inject(Router);
