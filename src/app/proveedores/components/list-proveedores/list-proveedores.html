@@ -1,0 +1,43 @@
+<div class="container-list" style="padding: 20px;">
+
+    <h3>Mapa de Ubicaciones</h3>
+    <div id="map-all" style="width: 100%; height: 400px; margin-bottom: 20px; border: 1px solid #ccc;"></div>
+
+    <div style="margin-bottom: 15px;">
+        <a routerLink="/proveedores/agregar" mat-flat-button color="primary">Agregar Proveedor</a>
+    </div>
+
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8" style="width: 100%;">
+
+        <ng-container matColumnDef="nombre">
+            <th mat-header-cell *matHeaderCellDef>Nombre</th>
+            <td mat-cell *matCellDef="let element"> {{ element.nombre }} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="direccion">
+            <th mat-header-cell *matHeaderCellDef>Dirección</th>
+            <td mat-cell *matCellDef="let element"> {{ element.direccion }} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="telefono">
+            <th mat-header-cell *matHeaderCellDef>Teléfono</th>
+            <td mat-cell *matCellDef="let element"> {{ element.telefono }} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="acciones">
+            <th mat-header-cell *matHeaderCellDef>Acciones</th>
+            <td mat-cell *matCellDef="let element">
+                <a class="Color1" routerLink="/proveedores/editar/{{element.idProveedor}}" mat-flat-button color="primary" style="margin-right: 8px;">
+                    Actualizar
+                </a>
+                <a  class="Color2" mat-flat-button color="warn" [routerLink]="['/proveedores/eliminar', element.idProveedor]">
+                     Eliminar
+                </a>
+            </td>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+        <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+    </table>
+
+</div>

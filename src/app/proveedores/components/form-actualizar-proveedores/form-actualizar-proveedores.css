@@ -1,0 +1,36 @@
+.form-container {
+    width: 100%; 
+    max-width: 100%; 
+    padding: 20px;  
+    margin: 0;       
+    box-sizing: border-box; 
+}
+
+.mat-card-title {
+    margin: 15px 0;
+    font-size: 1.5rem;
+}
+
+.full-width {
+    width: 50%;
+    margin-bottom: 10px;
+}
+
+.row-fields {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.half-width {
+    flex: 1; 
+}
+
+.map-section {
+    padding-top: 20px;
+}
+
+#map {
+    height: 550px; 
+    width: 100%;
+}
